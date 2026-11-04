@@ -13,7 +13,7 @@ export const site = {
   locale: 'en_US',
   contact: {
     // Replace with the studio's real, monitored contact details before launch.
-    email: 'reecenordic@gmail.com',
+    email: 'thoroughwrites@gmail.com',
     hours: 'Mon–Sat · 08:00–20:00 GMT',
     responseTime: 'Usually within a few working hours',
   },
@@ -24,7 +24,7 @@ export const site = {
     registeredAddress: '',
     /** e.g. 'England and Wales'. While empty, the Terms refer to the place of registration. */
     governingLaw: '',
-    privacyEmail: 'reecenordic@gmail.com',
+    privacyEmail: 'thoroughwrites@gmail.com',
     lastUpdated: '2026-09-26',
   },
   promo: {
